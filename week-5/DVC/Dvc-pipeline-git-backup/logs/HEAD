@@ -1,0 +1,24 @@
+0000000000000000000000000000000000000000 9338a3200b7da0c984ec77d134f197631afe4769 Vikash <vikashdas770@gmail.com> 1739095876 +0530	clone: from https://github.com/vikashishere/learnyard-dvc-pipeline.git
+9338a3200b7da0c984ec77d134f197631afe4769 034354523c7d0d207344c62ba1129431c6eb0dc4 Vikash <vikashdas770@gmail.com> 1739100987 +0530	commit: all pipeline components added to src
+034354523c7d0d207344c62ba1129431c6eb0dc4 ba0902e7be60ae972c49e0c928daa3d6b2989fff Vikash <vikashdas770@gmail.com> 1739102232 +0530	commit: pipeline automation done
+ba0902e7be60ae972c49e0c928daa3d6b2989fff ba0902e7be60ae972c49e0c928daa3d6b2989fff Vikash <vikashdas770@gmail.com> 1739103720 +0530	checkout: moving from main to ba0902e7be60ae972c49e0c928daa3d6b2989fff
+ba0902e7be60ae972c49e0c928daa3d6b2989fff ba0902e7be60ae972c49e0c928daa3d6b2989fff Vikash <vikashdas770@gmail.com> 1739103722 +0530	dvc: Restore HEAD to 'main'
+ba0902e7be60ae972c49e0c928daa3d6b2989fff ba0902e7be60ae972c49e0c928daa3d6b2989fff Vikash <vikashdas770@gmail.com> 1739103731 +0530	checkout: moving from main to ba0902e7be60ae972c49e0c928daa3d6b2989fff
+ba0902e7be60ae972c49e0c928daa3d6b2989fff 4ca1cbbff027e8feb923f3f5e4aae5dd00a4f43c Vikash <vikashdas770@gmail.com> 1739103800 +0530	commit: dvc: commit experiment 4bd1545316ec6812c64df429e9dd4fc4dedc2e61b2feef92b2ee5050dce10bed
+4ca1cbbff027e8feb923f3f5e4aae5dd00a4f43c ba0902e7be60ae972c49e0c928daa3d6b2989fff Vikash <vikashdas770@gmail.com> 1739103801 +0530	dvc: Restore HEAD to 'main'
+ba0902e7be60ae972c49e0c928daa3d6b2989fff ba0902e7be60ae972c49e0c928daa3d6b2989fff Vikash <vikashdas770@gmail.com> 1739103982 +0530	checkout: moving from main to ba0902e7be60ae972c49e0c928daa3d6b2989fff
+ba0902e7be60ae972c49e0c928daa3d6b2989fff ba0902e7be60ae972c49e0c928daa3d6b2989fff Vikash <vikashdas770@gmail.com> 1739103984 +0530	dvc: Restore HEAD to 'main'
+ba0902e7be60ae972c49e0c928daa3d6b2989fff ba0902e7be60ae972c49e0c928daa3d6b2989fff Vikash <vikashdas770@gmail.com> 1739103990 +0530	checkout: moving from main to ba0902e7be60ae972c49e0c928daa3d6b2989fff
+ba0902e7be60ae972c49e0c928daa3d6b2989fff afb9e33ae7bbf314c7e84316033c4691cd344b22 Vikash <vikashdas770@gmail.com> 1739104222 +0530	commit: dvc: commit experiment a89438559efed371b829c55b8f4750fe9fdc6db84d2ab813b437aefe3d5582e3
+afb9e33ae7bbf314c7e84316033c4691cd344b22 ba0902e7be60ae972c49e0c928daa3d6b2989fff Vikash <vikashdas770@gmail.com> 1739104222 +0530	dvc: Restore HEAD to 'main'
+ba0902e7be60ae972c49e0c928daa3d6b2989fff ba0902e7be60ae972c49e0c928daa3d6b2989fff Vikash <vikashdas770@gmail.com> 1739104279 +0530	checkout: moving from main to ba0902e7be60ae972c49e0c928daa3d6b2989fff
+ba0902e7be60ae972c49e0c928daa3d6b2989fff ba0902e7be60ae972c49e0c928daa3d6b2989fff Vikash <vikashdas770@gmail.com> 1739104282 +0530	dvc: Restore HEAD to 'main'
+ba0902e7be60ae972c49e0c928daa3d6b2989fff ba0902e7be60ae972c49e0c928daa3d6b2989fff Vikash <vikashdas770@gmail.com> 1739104290 +0530	checkout: moving from main to ba0902e7be60ae972c49e0c928daa3d6b2989fff
+ba0902e7be60ae972c49e0c928daa3d6b2989fff 06bc9b258f7d70fc5661e08e7e7b619c97d29b8e Vikash <vikashdas770@gmail.com> 1739104398 +0530	commit: dvc: commit experiment 431855be99acca8daa238a8a4c61df961d61e120a0ae52290a2e5fea261a07fe
+06bc9b258f7d70fc5661e08e7e7b619c97d29b8e ba0902e7be60ae972c49e0c928daa3d6b2989fff Vikash <vikashdas770@gmail.com> 1739104398 +0530	dvc: Restore HEAD to 'main'
+ba0902e7be60ae972c49e0c928daa3d6b2989fff 4ca1cbbff027e8feb923f3f5e4aae5dd00a4f43c Vikash <vikashdas770@gmail.com> 1739104871 +0530	checkout: moving from main to 4ca1cbbff027e8feb923f3f5e4aae5dd00a4f43c
+4ca1cbbff027e8feb923f3f5e4aae5dd00a4f43c ba0902e7be60ae972c49e0c928daa3d6b2989fff Vikash <vikashdas770@gmail.com> 1739104871 +0530	scm: Restore HEAD to 'main'
+ba0902e7be60ae972c49e0c928daa3d6b2989fff 87667a4a596c403fcb979249f17faea5b610dcd1 Vikash <vikashdas770@gmail.com> 1739104937 +0530	commit: dvc exp applied
+87667a4a596c403fcb979249f17faea5b610dcd1 433baacf4c8412106abd7fa10df7cc24191f312f Vikash <vikashdas770@gmail.com> 1739106270 +0530	commit: last commit
+0000000000000000000000000000000000000000 433baacf4c8412106abd7fa10df7cc24191f312f Osama-Cloudjune <Osama.Shabih@cloudjune.com> 1798452173 +0530
+433baacf4c8412106abd7fa10df7cc24191f312f 340270a2139608920b1965bb4c24c54266b1f6e1 Osama-Cloudjune <Osama.Shabih@cloudjune.com> 1798452221 +0530	commit: Update DVC pipeline README
