@@ -1,13 +1,14 @@
-# >>> setting up remote server:
-# - go to Dagshub (sign up with github)
-# - create > new repo > connect a repo > github > select the repo > connect repo > 
-#   go to dagshub repo > remote > experiments > copy tracking uri
-
-# https://dagshub.com/vikashdas770/learnyard-mlflow-lectures.mlflow
-
+# https://dagshub.com/osamashabih6960/Individual-Technical-Learning-Plan-Osama-Shabih-.mlflow
 
 # import dagshub
-# dagshub.init(repo_owner='vikashdas770', repo_name='learnyard-mlflow-lectures', mlflow=True)
+# dagshub.init(repo_owner='osamashabih6960', repo_name='Individual-Technical-Learning-Plan-Osama-Shabih-', mlflow=True)
+
+# import mlflow
+# with mlflow.start_run():
+#   mlflow.log_param('parameter name', 'value')
+#   mlflow.log_metric('metric name', 1)
+
+
 
 import mlflow
 import mlflow.sklearn
@@ -19,9 +20,9 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 import dagshub
-dagshub.init(repo_owner='vikashdas770', repo_name='learnyard-mlflow-lectures', mlflow=True)
+dagshub.init(repo_owner='osamashabih6960', repo_name='Individual-Technical-Learning-Plan-Osama-Shabih-', mlflow=True)
 
-mlflow.set_tracking_uri("https://dagshub.com/vikashdas770/learnyard-mlflow-lectures.mlflow")
+mlflow.set_tracking_uri("https://dagshub.com/osamashabih6960/Individual-Technical-Learning-Plan-Osama-Shabih-.mlflow")
 
 # Load Wine dataset
 wine = load_wine()
@@ -65,7 +66,7 @@ with mlflow.start_run():
     mlflow.log_artifact(__file__)
 
     # tags
-    mlflow.set_tags({"Author": 'Vikash', "Project": "Wine Classification"})
+    mlflow.set_tags({"Author": 'Osama', "Project": "Wine Classification"})
 
     # Log the model
     mlflow.sklearn.log_model(rf, "Random-Forest-Model")

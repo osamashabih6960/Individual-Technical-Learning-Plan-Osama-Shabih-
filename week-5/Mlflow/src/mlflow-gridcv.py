@@ -35,12 +35,10 @@ grid_search = GridSearchCV(estimator=rf, param_grid=param_grid, cv=5, n_jobs=-1,
 # print(best_params)
 # print(best_score)
 # # Till here
-
 import dagshub
-dagshub.init(repo_owner='vikashdas770', repo_name='learnyard-mlflow-lectures', mlflow=True)
+dagshub.init(repo_owner='osamashabih6960', repo_name='Individual-Technical-Learning-Plan-Osama-Shabih-', mlflow=True)
 
-mlflow.set_tracking_uri("https://dagshub.com/vikashdas770/learnyard-mlflow-lectures.mlflow")
-
+mlflow.set_tracking_uri("https://dagshub.com/osamashabih6960/Individual-Technical-Learning-Plan-Osama-Shabih-.mlflow")
 mlflow.set_experiment('breast-cancer-rf-hp')
 
 with mlflow.start_run() as parent:
